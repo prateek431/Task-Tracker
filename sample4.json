@@ -1,0 +1,28 @@
+{
+  "programs": [
+    {
+      "program_id": "P001",
+      "program_name": "Digital Transformation",
+      "projects": [
+        {
+          "project_id": "PR001",
+          "project_name": "Task Automation",
+          "users": [
+            {
+              "user_id": "U001",
+              "user_name": "Prateek"
+            }
+          ],
+          "tasks": [
+            {
+              "task_id": "Design Workflow",
+              "task_name": "T001",
+              "owner_id": "U001",
+              "task_status": "pending"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
